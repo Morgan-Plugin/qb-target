@@ -1,0 +1,140 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+* {
+    user-select: none;
+}
+
+#target-wrapper {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+}
+
+.circle img {
+    display: none;
+    top: 25vw;
+    left: 50vw;
+    position: absolute;
+    width: 30px;
+    height: 30px;
+}
+
+#target-eye {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 2.4vh;
+    height: 2.4vh;
+    z-index: 2;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    transition: filter 0.3s, color 0.3s;
+}
+
+#target-eye svg,
+#target-eye img,
+#target-eye i {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.hexagon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 5.5vh;
+    height: 5.5vh;
+    z-index: 1;
+    transition: all 0.3s;
+    pointer-events: none;
+}
+
+.hexagon img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: all 0.3s;
+}
+
+.alttakim {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.alttakim img {
+    position: absolute;
+    top: 51.7vh;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 3.5vh;
+    height: 5.5vh;
+    object-fit: contain;
+    opacity: 0.0;
+    transition: all 0.4s;
+}
+
+#target-label-wrapper {
+    position: absolute;
+    left: 92.5vh;
+    top: 47%;
+    pointer-events: auto;
+}
+
+.container {
+    position: absolute;
+    width: fit-content;
+    height: 6.6667vw;
+    align-content: center;
+    justify-content: center;
+    margin-top: .1333vw;
+}
+
+#target-label:hover {
+    filter: drop-shadow(0vw 0vw .9333vw #117259);
+    text-shadow: 0.05vh 0.05vh 0.05vh #117259;
+}
+
+#target-label {
+    transition: all 0.3s;
+    width: 9.25vw;
+    height: 3.125vw;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    margin-top: 0.6667vw;
+    flex-direction: column;
+    list-style: none;
+    font-family: Inter, Montserrat, Arial, sans-serif;
+    font-size: 0.7vw;
+    font-style: normal;
+    font-weight: 100;
+    line-height: 2vw;
+    letter-spacing: .0133vw;
+    text-decoration: none;
+    text-transform: none;
+    color: #ffffffe5;
+    text-shadow: 0.1vh 0.1vh 0.1vh #000000;
+}
