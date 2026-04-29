@@ -1,3 +1,10 @@
+
+![](https://img.shields.io/github/downloads/communityox/ox_target/total?logo=github)
+![](https://img.shields.io/github/downloads/communityox/ox_target/latest/total?logo=github)
+![](https://img.shields.io/github/contributors/communityox/ox_target?logo=github)
+![](https://img.shields.io/github/v/release/communityox/ox_target?logo=github) 
+
+
 # qb-target
 
 qb-target is a targeting solution that allows interaction with any predefined entity, model, entity type or polyzone. While activated you can easily and safely replace markers and distance checking, instead relying on intuitive design to improve player experiences and optimize interaction.
